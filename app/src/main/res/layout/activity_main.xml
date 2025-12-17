@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="12dp"
+    android:background="@color/light_pink"
+    tools:context=".MainActivity">
+
+    <EditText
+        android:id="@+id/sonucekrani"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/white"
+        android:cursorVisible="false"
+        android:focusable="false"
+        android:gravity="end|center_vertical"
+        android:inputType="none"
+        android:padding="16dp"
+        android:text="0"
+        android:textColor="@color/black"
+        android:textSize="40sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHeight_percent="0.22" />
+
+    <Button
+        android:id="@+id/c"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="C"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/sonucekrani"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/bol"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/bol"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="/"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/sonucekrani"
+        app:layout_constraintStart_toEndOf="@id/c"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/yedi"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="7"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/c"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/sekiz"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/sekiz"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="8"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/c"
+        app:layout_constraintStart_toEndOf="@id/yedi"
+        app:layout_constraintEnd_toStartOf="@id/dokuz"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/dokuz"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="9"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/c"
+        app:layout_constraintStart_toEndOf="@id/sekiz"
+        app:layout_constraintEnd_toStartOf="@id/carp"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/carp"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="×"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/c"
+        app:layout_constraintStart_toEndOf="@id/dokuz"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/dort"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="4"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/yedi"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/bes"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/bes"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="5"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/yedi"
+        app:layout_constraintStart_toEndOf="@id/dort"
+        app:layout_constraintEnd_toStartOf="@id/alti"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/alti"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="6"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/yedi"
+        app:layout_constraintStart_toEndOf="@id/bes"
+        app:layout_constraintEnd_toStartOf="@id/eksi"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/eksi"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="-"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/yedi"
+        app:layout_constraintStart_toEndOf="@id/alti"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/bir"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="1"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/dort"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/iki"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/iki"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="2"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/dort"
+        app:layout_constraintStart_toEndOf="@id/bir"
+        app:layout_constraintEnd_toStartOf="@id/uc"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/uc"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="3"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/dort"
+        app:layout_constraintStart_toEndOf="@id/iki"
+        app:layout_constraintEnd_toStartOf="@id/arti"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/arti"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="+"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/dort"
+        app:layout_constraintStart_toEndOf="@id/uc"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/sifir"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="0"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/bir"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/nokta"
+        app:layout_constraintHorizontal_weight="2" />
+
+    <Button
+        android:id="@+id/nokta"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="."
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/bir"
+        app:layout_constraintStart_toEndOf="@id/sifir"
+        app:layout_constraintEnd_toStartOf="@id/esit"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <Button
+        android:id="@+id/esit"
+        android:layout_width="0dp"
+        android:layout_height="80dp"
+        android:layout_margin="6dp"
+        android:text="="
+        android:textColor="#FFFFFF"
+        android:backgroundTint="@color/pink"
+        app:layout_constraintTop_toBottomOf="@id/bir"
+        app:layout_constraintStart_toEndOf="@id/nokta"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_weight="1" />
+
+    <ImageView
+        android:id="@+id/hv"
+        android:layout_width="127dp"
+        android:layout_height="105dp"
+        android:layout_marginStart="128dp"
+        android:layout_marginTop="12dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/esit"
+        app:srcCompat="@drawable/ekran_g_r_nt_s__2025_11_05_144324" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
